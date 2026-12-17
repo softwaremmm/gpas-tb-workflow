@@ -421,9 +421,9 @@ process pick_reference {
     path reference_genomes_dir
 
     output:
-    tuple val(sample_name), val(ref_id), path("*.fasta.gz"), emit: fasta, optional: true
-    tuple val(sample_name), val(ref_id), path("*.gbk"), path("*.csv"), path("*null_positions.txt"), emit: genbank, optional: true
-    tuple val(sample_name), val(ref_id), path("clockwork"), emit: clockwork, optional: true
+    tuple val(sample_name), val(ref_id), path("*.fasta.gz"), emit: fasta
+    tuple val(sample_name), val(ref_id), path("*.gbk"), path("*.csv"), path("*null_positions.txt"), emit: genbank
+    tuple val(sample_name), val(ref_id), path("clockwork"), emit: clockwork
 
     script:
     """
